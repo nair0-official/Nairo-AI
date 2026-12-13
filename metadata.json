@@ -1,0 +1,6 @@
+{
+  "name": "NAIRO",
+  "description": "Personal AI voice assistant with floating overlay bubble, accessibility screen reader and device control, and persistent local memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

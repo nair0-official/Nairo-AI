@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">NAIRO</string>
+    <string name="nairo_tagline">Neural Voice &amp; Screen Companion</string>
+    <string name="accessibility_service_description">Allows NAIRO to read visible screen content when asked and perform hands-free voice navigation actions such as tapping buttons, scrolling, typing text, or going Home and Back.</string>
+
+    <!-- Navigation -->
+    <string name="nav_voice">Voice</string>
+    <string name="nav_memories">Memory</string>
+    <string name="nav_controls">Controls</string>
+
+    <!-- Statuses -->
+    <string name="status_idle">Ready to assist</string>
+    <string name="status_listening">Listening…</string>
+    <string name="status_thinking">Thinking…</string>
+    <string name="status_speaking">Speaking…</string>
+    <string name="status_error">Attention needed</string>
+
+    <!-- Bubble Service Notification -->
+    <string name="bubble_notification_channel_id">nairo_overlay_channel</string>
+    <string name="bubble_notification_channel_name">NAIRO Floating Orb</string>
+    <string name="bubble_notification_title">NAIRO is active</string>
+    <string name="bubble_notification_text">Tap the floating orb anywhere to speak with NAIRO.</string>
+    <string name="bubble_action_open">Open NAIRO</string>
+    <string name="bubble_action_stop">Stop Bubble</string>
+
+    <!-- Permissions -->
+    <string name="perm_mic_title">Microphone</string>
+    <string name="perm_mic_desc">Listen to your voice commands in English or Hinglish</string>
+    <string name="perm_overlay_title">Floating Orb Overlay</string>
+    <string name="perm_overlay_desc">Show draggable NAIRO icon over other apps</string>
+    <string name="perm_accessibility_title">Screen Reader &amp; Control</string>
+    <string name="perm_accessibility_desc">Read screen text and tap or scroll hands-free</string>
+    <string name="perm_notifications_title">Service Notifications</string>
+    <string name="perm_notifications_desc">Keep the floating NAIRO orb running reliably</string>
+    <string name="perm_granted">Active</string>
+    <string name="perm_required">Enable</string>
+
+    <!-- UI Labels -->
+    <string name="input_hint">Ask NAIRO anything in English or Hinglish…</string>
+    <string name="send_message_desc">Send message to NAIRO</string>
+    <string name="mic_button_desc">Toggle voice listening</string>
+    <string name="stop_speech_desc">Stop speaking</string>
+    <string name="bubble_toggle_label">Floating Bubble</string>
+    <string name="memory_empty_title">No saved memories yet</string>
+    <string name="memory_empty_subtitle">Tell NAIRO things like &quot;Remember my Wi-Fi password is…&quot; or add facts manually below.</string>
+    <string name="memory_add_hint">Add a preference or fact to remember…</string>
+    <string name="memory_search_hint">Search memories…</string>
+</resources>
